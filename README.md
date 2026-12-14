@@ -286,6 +286,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Creature](https://creature.kestrelmoon.com)** – Animation tool with procedural and mesh-based deformation. `PAID`
 - **[DragonBones](https://dragonbones.github.io)** – Free 2D skeletal animation with an editor and open runtimes. `OSS` `FREE`
 - **[Live2D Cubism](https://www.live2d.com/en/cubism/)** – Layered 2D character animation used in visual novels and VTuber rigs. `FREEMIUM`
+- **[LoopWeave](https://loopweave.wisedove512.chatgpt.site/)** – Animates scrolling PNG layers at integer pixel speeds and exports looped sprite sheets. `FREE` `WEB`
 - **[Moho](https://moho.lostmarble.com)** – 2D rigging and animation suite with powerful bone and physics tools. `PAID`
 - **[OpenToonz](https://opentoonz.github.io)** – Professional 2D animation suite used by Studio Ghibli. `OSS` `FREE`
 - **[Pencil2D](https://www.pencil2d.org)** – Simple hand-drawn animation for frame-by-frame work. `OSS` `FREE`
