@@ -479,6 +479,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Niagara](https://dev.epicgames.com/documentation/en-us/unreal-engine/niagara-visual-effects-system-in-unreal-engine)** – Unreal's node-based VFX system for particles and simulations. `FREE`
 - **[Notch](https://www.notch.one)** – Real-time motion graphics and VFX for live and interactive content. `PAID`
 - **[Particle Designer](https://www.71squared.com/particledesigner)** – macOS particle editor with plist and sprite-sheet export. `PAID`
+- **[PixelFx Studio](https://pixelfx.io)** – Browser studio for 245 MIT pixel art VFX sprite sheets, 274 CC0 retro SFX and 108 WebGL2 shaders. `FREE` `WEB`
 - **[PopcornFX](https://www.popcornfx.com)** – High-performance particle middleware used in AAA productions. `FREEMIUM`
 - **[SpriteMancer](https://spritemancer.com)** – Particle, fluid and smear effects for 2D sprites, with a node graph and sprite-sheet export. `PAID`
 - **[TimelineFX](https://www.rigzsoft.co.uk)** – Particle editor with an extensive library and engine exporters. `PAID`
