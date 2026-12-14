@@ -249,6 +249,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Pyxel Edit](https://pyxeledit.com)** – Pixel editor with excellent tile and animation workflows. `PAID`
 - **[Sprite Fusion](https://www.spritefusion.com)** – Free browser tilemap and sprite-sheet editor with a Tiled exporter. `FREEMIUM` `WEB`
 - **[Tilesetter](https://www.tilesetter.org)** – Generate complete tilesets and autotiles from a few hand-drawn pieces. `PAID`
+- **[Spritemo](https://spritemo.com/)** – AI pixel art and animated 2D game sprite sheet generator with consistent multi-frame character exports for indie game engines. `FREEMIUM` `WEB`
 
 ### 3.2 Digital Painting and Illustration
 
