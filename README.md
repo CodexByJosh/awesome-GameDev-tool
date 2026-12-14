@@ -371,6 +371,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[Cinema 4D](https://www.maxon.net/en/cinema-4d)** – Motion-graphics favourite with a gentle modelling workflow. `PAID`
 - **[Dust3D](https://dust3d.org)** – Open-source tool for quickly rigging and texturing simple 3D models. `OSS` `FREE`
 - **[Houdini](https://www.sidefx.com)** – Procedural modelling, simulation and VFX; also has a free Apprentice version. `FREEMIUM`
+- **[MeshSprout](https://meshsprout.com/)** – Browser-based AI 3D game asset studio turning concept art into rigged characters, props, and Unity-ready packages. `FREEMIUM` `WEB`
 - **[Modo](https://www.foundry.com/products/modo)** – Modelling-centric 3D package with strong subdivision and UV tools. `PAID`
 - **[Plasticity](https://www.plasticity.xyz)** – CAD-like modelling with a game-art-friendly export path. `PAID`
 - **[SketchUp](https://www.sketchup.com)** – Very approachable architectural and blockout modelling. `FREEMIUM`
