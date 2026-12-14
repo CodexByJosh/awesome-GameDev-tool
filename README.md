@@ -907,6 +907,7 @@ New to this list (or to gamedev)? Pick your path — everything is linked in the
 - **[rembg](https://github.com/danielgatis/rembg)** – One-command background removal library. `OSS` `FREE` `AI`
 - **[Retro Diffusion](https://retrodiffusion.ai)** – Pixel-art-specific generation and animation models. `PAID` `AI` `WEB`
 - **[Scenario](https://www.scenario.com)** – AI asset generation built specifically for game studios. `FREEMIUM` `AI` `WEB`
+- **[Scenloop](https://scenloop.com/)** – Browser tool for AI-assisted 2D parallax backgrounds with an interactive preview and a downloadable Godot sample. `FREEMIUM` `AI` `WEB`
 - **[Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** – The popular kitchen-sink interface for local image generation. `OSS` `FREE` `AI`
 - **[Topaz Photo AI](https://www.topazlabs.com)** – Commercial upscaling and noise removal suite. `PAID` `AI`
 - **[Upscayl](https://upscayl.org)** – Free, offline AI upscaler for textures and key art. `OSS` `FREE` `AI`
